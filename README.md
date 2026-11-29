@@ -8,4 +8,4 @@ On newer projects, I sometimes use coding tools to help write and change code. I
 
 Most of my newer apps are private right now, so I keep longer write-ups, design choices, and current status notes in my [engineering portfolio](https://github.com/aidenmarcus805-coder/engineering-portfolio).
 
-[My first games and devlogs](https://aidnwastaken.itch.io/)
+[Early games and devlogs on itch.io](https://aidnwastaken.itch.io/) — Projects I shared when I was around 11.

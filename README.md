@@ -1,6 +1,6 @@
 # Aiden Marcus Munoz
 
-Hi, I'm Aiden Marcus Munoz. I build software by picking a real problem and trying to make a tool that helps with it.
+Hi, I'm Aiden Marcus Munoz. I build software by picking a real problem and trying to make a tool that helps with it. Filming and editing got me interested in building tools for photographers and video editors.
 
 I started making Roblox games in early 2017 when I was 7. They were very basic at first, and they gradually got more complex as I kept building. I started scripting at 9, kept making Roblox games, and later mixed in Unreal Engine 4, which was tougher to learn. In 2023 I put together the OHS Finance Club website. Today, most of my time goes into practical apps. I am building [Quartz Editor](https://quartzeditor.com), a Premiere Pro assistant for events, sports, family moments, and weddings, and CrewNotice, an offline-first tablet app for agricultural forms. I also work on Quartz Photo for RAW photos, run a small home server on an Intel NUC using Ubuntu and Docker, and share [Quartz Canvas](https://github.com/aidenmarcus805-coder/quartz-canvas), a public TypeScript project for local AI-assisted interface editing. I also built [UMusicMail](https://github.com/aidenmarcus805-coder/engineering-portfolio/blob/main/projects/umusicmail.md), a prototype alternative to StudioCDN for record labels sharing unreleased tracks.
 

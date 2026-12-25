@@ -1,4 +1,4 @@
-# Aiden Marcus Munoz
+# Aiden Munoz
 
 Hi, I'm Aiden Munoz. I build software by picking a real problem and trying to make a tool that helps with it. Filming and editing got me interested in building tools for photographers and video editors.
 

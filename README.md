@@ -3,7 +3,6 @@
 I’m a student, developer, AI connoisseur. Started making Roblox games at 7, started coding at 9, and never really stopped building stuff I wished existed.
 
 ### Right now
-Running [**Munoz Software**](https://munozsoftware.com), working with a local business [Etchandy Farms](https://ocproduce.com/our_growers.asp).  
 Building [**Quartz Editor**](https://quartzeditor.com) — a standalone AI video editor born from filming weddings and wishing cutting footage didn't eat a whole week.  
 Building **Atlas** — a desktop app where people and AI agents keep track of a whole project on one live map.  
 Maintaining [**Agent Workspaces**](https://github.com/aidenmarcus805-coder/agent-workspaces) — gives AI agents their own virtual Windows monitors so they stop stealing my mouse.  

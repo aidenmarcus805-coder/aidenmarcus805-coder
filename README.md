@@ -17,6 +17,6 @@ CUDA · TensorRT · ONNX · FFmpeg · WebGPU · Linux
 Filming and editing video, babysitting an Intel NUC home server on Ubuntu, and occasionally cringing at the games I posted on [itch.io](https://aidnwastaken.itch.io/) when I was 11.
 
 ### Say hello
-[Email](mailto:aidenmarcus805@gmail.com) · [Munoz Software](https://munozsoftware.com) · [Quartz](https://quartzeditor.com) · [Portfolio](https://github.com/aidenmarcus805-coder/engineering-portfolio) · [itch.io](https://aidnwastaken.itch.io/)
+[Email](mailto:aidenmarcus805@gmail.com) · [Quartz](https://quartzeditor.com) · [Portfolio](https://github.com/aidenmarcus805-coder/engineering-portfolio) · [itch.io](https://aidnwastaken.itch.io/)
 
 Not everything here is polished. Most of my main apps live in private repos, some public ones are experiments, and I learn from all of them.

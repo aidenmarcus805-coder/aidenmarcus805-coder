@@ -1,6 +1,6 @@
 # Hi, I’m Aiden 👋
 
-I’m a student, developer, and AI connoisseur. Started making Roblox games at 7, started coding at 9, and never really stopped building stuff I wished existed.
+I’m a student, developer, AI connoisseur. Started making Roblox games at 7, started coding at 9, and never really stopped building stuff I wished existed.
 
 ### Right now
 Running [**Munoz Software**](https://munozsoftware.com), working with a local business [Etchandy Farms](https://ocproduce.com/our_growers.asp).  

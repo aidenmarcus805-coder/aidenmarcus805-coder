@@ -8,7 +8,9 @@ Building **Atlas** — a workspace for people and AI agents.
 Happy to chat or collaborate on the next big thing.
 
 ### What I work with
-[![My Skills](https://skillicons.dev/icons?i=ts,rust,nodejs,electron,react,solidjs,nextjs,postgres,pytorch,aws,docker&perline=11)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=ts,rust,py,nodejs,electron,react,nextjs,postgres,pytorch,aws,cloudflare,docker&perline=12)](https://skillicons.dev)
+
+CUDA · TensorRT · ONNX · FFmpeg · WebGPU · Linux
 
 ### Outside the code
 Filming, editing video, and tinkering with my Ubuntu home server.

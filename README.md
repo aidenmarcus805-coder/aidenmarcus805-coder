@@ -1,6 +1,6 @@
 # Hi, I’m Aiden 👋
 
-I’m a student / developer / self-taught builder who likes making desktop apps and AI tools.
+I’m a student / developer / AI connoisseur who likes making desktop apps and AI tools.
 
 ### Right now
 Building [**Quartz Editor**](https://quartzeditor.com) — an AI video editor.  

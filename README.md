@@ -3,7 +3,7 @@
 I’m a student / developer / AI connoisseur who likes making desktop apps and AI tools.
 
 ### Right now
-Running [**Munoz Software**](https://quartzeditor.com), working on a project for [Etchandy Farms](https://ocproduce.com/our_growers.asp)
+Running [**Munoz Software**](https://quartzeditor.com), working with a local business [Etchandy Farms](https://ocproduce.com/our_growers.asp)
 Building [**Quartz Editor**](https://quartzeditor.com) — an AI video editor.  
 Building **Atlas** — a workspace for people and AI agents.  
 Happy to chat or collaborate on the next big thing.

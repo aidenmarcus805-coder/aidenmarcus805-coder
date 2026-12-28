@@ -1,11 +1,12 @@
 # Hi, I’m Aiden 👋
 
-I’m a student / developer / self-taught builder who likes making desktop apps and AI tools.
+I’m a student and self-taught builder. Started making Roblox games at 7, started coding at 9, and somehow never stopped building things I wished existed.
 
 ### Right now
-Building [**Quartz Editor**](https://quartzeditor.com) — an AI video editor.  
-Building **Atlas** — a workspace for people and AI agents.  
-Happy to chat or collaborate on the next big thing.
+Building [**Quartz Editor**](https://quartzeditor.com) — a standalone AI video editor born from filming weddings and wishing cutting footage didn't eat a whole week.  
+Building **Atlas** — a desktop app where people and AI agents keep track of a whole project on one live map.  
+Maintaining [**Agent Workspaces**](https://github.com/aidenmarcus805-coder/agent-workspaces) — gives AI agents their own virtual Windows monitors so they stop stealing my mouse.  
+Always down to talk shop or build something weird.
 
 ### What I work with
 [![My Skills](https://skillicons.dev/icons?i=ts,rust,py,nodejs,electron,react,nextjs,postgres,pytorch,aws,cloudflare,docker&perline=12)](https://skillicons.dev)
@@ -13,9 +14,9 @@ Happy to chat or collaborate on the next big thing.
 CUDA · TensorRT · ONNX · FFmpeg · WebGPU · Linux
 
 ### Outside the code
-Filming, editing video, and tinkering with my Ubuntu home server.
+Filming and editing video, babysitting an Intel NUC home server on Ubuntu, and occasionally cringing at the games I posted on [itch.io](https://aidnwastaken.itch.io/) when I was 11.
 
 ### Say hello
-[Email](mailto:aidenmarcus805@gmail.com) · [Website](https://quartzeditor.com) · [Portfolio](https://github.com/aidenmarcus805-coder/engineering-portfolio) · [itch.io](https://aidnwastaken.itch.io/)
+[Email](mailto:aidenmarcus805@gmail.com) · [Quartz](https://quartzeditor.com) · [Portfolio](https://github.com/aidenmarcus805-coder/engineering-portfolio) · [itch.io](https://aidnwastaken.itch.io/)
 
-Not everything here is polished. Some repos are experiments, and I learn from those too.
+Not everything here is polished. Most of my main apps live in private repos, some public ones are experiments, and I learn from all of them.
